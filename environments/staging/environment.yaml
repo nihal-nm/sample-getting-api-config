@@ -4,7 +4,7 @@
 version: 1.0
 app:
   # build id to deploy. if 'version' is commented out, the application is not deployed
-  version: ""
+  version: "39d6ca1d-8268-40dd-b8b0-59b7b2c08de1"
 
   # configure endpoints
   endpoints: public
